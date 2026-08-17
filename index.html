@@ -1,0 +1,2269 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>HS Shoes | Footwear Brand in Liaquatabad, Karachi</title>
+  <meta name="description" content="Discover HS Shoes, a footwear brand with 10 years of experience based in Liaquatabad, Karachi. Explore footwear and order directly via WhatsApp.">
+  <meta name="keywords" content="HS Shoes Karachi, HS Shoes Liaquatabad, Shoes in Liaquatabad, Shoe shop in Karachi, Footwear brand Karachi, Shoes Karachi">
+
+  <meta name="theme-color" content="#e52d27">
+  <meta property="og:title" content="HS Shoes | Footwear Brand in Liaquatabad, Karachi">
+  <meta property="og:description" content="Step Into Your Style. HS Shoes — 10 years of footwear experience.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23e52d27'/%3E%3Ctext x='50' y='66' font-size='46' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'%3EHS%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --red: #e52d27;
+      --orange: #f36b21;
+      --black: #101010;
+      --gray: #f4f4f4;
+      --muted: #707070;
+      --white: #ffffff;
+      --line: #e8e8e8;
+      --green: #1e9e62;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "DM Sans", sans-serif;
+      color: var(--black);
+      background: #fff;
+      line-height: 1.55;
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button,
+    input,
+    select {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    .container {
+      width: min(1160px, 92%);
+      margin: auto;
+    }
+
+    /* =========================
+       HEADER
+    ========================= */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255,255,255,.94);
+      border-bottom: 1px solid #eee;
+      backdrop-filter: blur(14px);
+    }
+
+    .nav {
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 800;
+      font-size: 25px;
+      letter-spacing: -1.2px;
+    }
+
+    .brand span {
+      color: var(--red);
+    }
+
+    .desktop-nav {
+      display: none;
+      gap: 27px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .desktop-nav a:hover {
+      color: var(--red);
+    }
+
+    .nav-actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .icon-btn,
+    .hamb {
+      border: 0;
+      background: #f5f5f5;
+      border-radius: 12px;
+      width: 42px;
+      height: 42px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .whatsapp-icon {
+      background: var(--green);
+      color: white;
+    }
+
+    .hamb {
+      font-size: 20px;
+    }
+
+    /* =========================
+       HERO
+    ========================= */
+
+    .hero {
+      min-height: 690px;
+      display: grid;
+      align-items: center;
+      background:
+        radial-gradient(
+          circle at 75% 40%,
+          #ff7b2a 0,
+          #e52d27 27%,
+          #121212 68%
+        );
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: 35px;
+      padding: 70px 0;
+    }
+
+    .hero-copy {
+      color: #fff;
+    }
+
+    .badge {
+      display: inline-flex;
+      padding: 8px 12px;
+      border-radius: 99px;
+      background: #ffffff1b;
+      border: 1px solid #ffffff33;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .8px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(50px, 12vw, 92px);
+      line-height: .92;
+      letter-spacing: -4px;
+      margin: 20px 0;
+    }
+
+    .hero h1 span {
+      color: #ffb24a;
+    }
+
+    .hero p {
+      max-width: 590px;
+      color: #f4f4f4;
+      font-size: 17px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 11px;
+      margin-top: 25px;
+    }
+
+    .btn {
+      border: 0;
+      border-radius: 12px;
+      padding: 14px 19px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: .2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-red {
+      background: linear-gradient(135deg, var(--red), var(--orange));
+      color: #fff;
+    }
+
+    .btn-white {
+      background: #fff;
+      color: #111;
+    }
+
+    .hero-visual {
+      min-height: 300px;
+      border-radius: 28px;
+      background:
+        linear-gradient(145deg, #ffffff22, #00000055),
+        url("https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=82")
+        center / cover;
+      box-shadow: 0 30px 80px #0008;
+      transform: rotate(1deg);
+      position: relative;
+    }
+
+    .hero-visual::after {
+      content: "10 YEARS";
+      position: absolute;
+      right: 18px;
+      bottom: 18px;
+      background: #fff;
+      color: #111;
+      border-radius: 14px;
+      padding: 13px 15px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    /* =========================
+       TRUST
+    ========================= */
+
+    .trust {
+      padding: 28px 0;
+      background: #111;
+      color: #fff;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      text-align: center;
+    }
+
+    .stat strong {
+      display: block;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 25px;
+    }
+
+    .stat span {
+      font-size: 12px;
+      color: #aaa;
+    }
+
+    /* =========================
+       GENERAL SECTIONS
+    ========================= */
+
+    .section {
+      padding: 78px 0;
+    }
+
+    .section-head {
+      margin-bottom: 28px;
+    }
+
+    .eyebrow {
+      color: var(--red);
+      font-size: 12px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 1.7px;
+    }
+
+    .title {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(35px, 7vw, 54px);
+      line-height: 1.05;
+      letter-spacing: -2px;
+      margin: 7px 0;
+    }
+
+    .lead {
+      color: var(--muted);
+      max-width: 650px;
+    }
+
+    /* =========================
+       FILTERS
+    ========================= */
+
+    .filters {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+    }
+
+    .filter {
+      white-space: nowrap;
+      border: 1px solid var(--line);
+      background: #fff;
+      padding: 10px 14px;
+      border-radius: 99px;
+      font-weight: 700;
+    }
+
+    .filter.active {
+      background: #111;
+      color: #fff;
+      border-color: #111;
+    }
+
+    /* =========================
+       PRODUCTS
+    ========================= */
+
+    .products {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 13px;
+    }
+
+    .product {
+      border: 1px solid var(--line);
+      border-radius: 19px;
+      overflow: hidden;
+      background: #fff;
+      transition: .25s;
+      position: relative;
+    }
+
+    .product:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 50px #00000010;
+    }
+
+    .product-img {
+      height: 190px;
+      background: #eee center / cover;
+      position: relative;
+    }
+
+    .placeholder {
+      display: grid;
+      place-items: center;
+      color: #aaa;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .product-body {
+      padding: 14px;
+    }
+
+    .product h3 {
+      font-family: "Space Grotesk", sans-serif;
+      margin: 0;
+      font-size: 18px;
+    }
+
+    .product .meta {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 5px 0 10px;
+    }
+
+    .product .price {
+      font-weight: 900;
+      color: var(--red);
+      margin-bottom: 10px;
+    }
+
+    .product-actions {
+      display: grid;
+      gap: 7px;
+    }
+
+    .small-btn {
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+      background: #fff;
+      font-weight: 800;
+    }
+
+    .small-btn.red {
+      background: var(--red);
+      color: #fff;
+      border-color: var(--red);
+    }
+
+    .edit-note {
+      padding: 14px;
+      border-radius: 14px;
+      background: #fff5ed;
+      border: 1px solid #ffd8bd;
+      color: #78421f;
+      font-size: 13px;
+      margin-top: 15px;
+    }
+
+    /* =========================
+       ABOUT
+    ========================= */
+
+    .about {
+      display: grid;
+      gap: 25px;
+    }
+
+    .about-card {
+      background: #111;
+      color: #fff;
+      border-radius: 25px;
+      padding: 32px;
+    }
+
+    .about-card h3 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 32px;
+      margin: 0 0 12px;
+    }
+
+    .about-card p {
+      color: #ccc;
+    }
+
+    /* =========================
+       WHY CHOOSE
+    ========================= */
+
+    .why {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .why-card {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 17px;
+      background: #fff;
+    }
+
+    .why-card .num {
+      font-size: 25px;
+    }
+
+    .why-card h3 {
+      margin: 8px 0 4px;
+      font-size: 16px;
+    }
+
+    .why-card p {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    /* =========================
+       INSTAGRAM
+    ========================= */
+
+    .social {
+      background: linear-gradient(135deg, #111, #2a1712);
+      color: #fff;
+      border-radius: 28px;
+      padding: 38px 25px;
+      display: grid;
+      gap: 20px;
+    }
+
+    .social p {
+      color: #ccc;
+    }
+
+    .insta {
+      background: linear-gradient(
+        135deg,
+        #ff8a00,
+        #e52d27,
+        #9b36b7
+      );
+      color: #fff;
+    }
+
+    /* =========================
+       CONTACT
+    ========================= */
+
+    .contact {
+      display: grid;
+      gap: 18px;
+    }
+
+    .contact-box {
+      padding: 25px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+    }
+
+    .contact-box p {
+      margin: 9px 0;
+      color: var(--muted);
+    }
+
+    .contact-box a {
+      font-weight: 800;
+    }
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    footer {
+      background: #111;
+      color: #aaa;
+      padding: 45px 0 100px;
+    }
+
+    .footer-grid {
+      display: grid;
+      gap: 25px;
+    }
+
+    .footer-brand {
+      color: #fff;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 13px;
+    }
+
+    .footer-links a:hover {
+      color: #fff;
+    }
+
+    /* =========================
+       PRODUCT DETAILS MODAL
+    ========================= */
+
+    .product-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background: #0009;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .product-modal.open {
+      display: flex;
+    }
+
+    .product-modal-card {
+      width: min(760px, 100%);
+      max-height: 92vh;
+      overflow: auto;
+      background: #fff;
+      border-radius: 24px;
+      box-shadow: 0 30px 100px #0008;
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      right: 14px;
+      top: 14px;
+      z-index: 2;
+      border: 0;
+      background: #111;
+      color: #fff;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      font-size: 18px;
+    }
+
+    .modal-image {
+      height: 330px;
+      background: #eee center / cover;
+    }
+
+    .modal-content {
+      padding: 25px;
+    }
+
+    .modal-content h2 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 32px;
+      margin: 0 0 8px;
+    }
+
+    .modal-price {
+      font-size: 21px;
+      font-weight: 900;
+      color: var(--red);
+      margin: 10px 0;
+    }
+
+    .modal-meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 14px;
+    }
+
+    .modal-description {
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 9px;
+      flex-wrap: wrap;
+    }
+
+    /* =========================
+       CART
+    ========================= */
+
+    .cart-drawer {
+      position: fixed;
+      right: 0;
+      top: 0;
+      height: 100%;
+      width: min(390px, 92%);
+      background: #fff;
+      z-index: 100;
+      transform: translateX(105%);
+      transition: .3s;
+      box-shadow: -20px 0 60px #0003;
+      padding: 22px;
+    }
+
+    .cart-drawer.open {
+      transform: translateX(0);
+    }
+
+    .cart-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .cart-items {
+      margin: 25px 0;
+      color: var(--muted);
+    }
+
+    .close {
+      border: 0;
+      background: #eee;
+      border-radius: 10px;
+      width: 38px;
+      height: 38px;
+    }
+
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: #0007;
+      z-index: 90;
+      display: none;
+    }
+
+    .overlay.open {
+      display: block;
+    }
+
+    /* =========================
+       MOBILE STICKY BAR
+    ========================= */
+
+    .sticky {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #fff;
+      border-top: 1px solid #ddd;
+      z-index: 60;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      padding: 7px;
+      gap: 6px;
+    }
+
+    .sticky a {
+      padding: 11px;
+      text-align: center;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 12px;
+    }
+
+    .s-red {
+      background: var(--red);
+      color: #fff;
+    }
+
+    .s-green {
+      background: var(--green);
+      color: #fff;
+    }
+
+    /* =========================
+       TOAST
+    ========================= */
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 75px;
+      transform: translate(-50%, 20px);
+      background: #111;
+      color: #fff;
+      padding: 12px 16px;
+      border-radius: 12px;
+      opacity: 0;
+      pointer-events: none;
+      transition: .25s;
+      z-index: 200;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    /* =========================
+       DESKTOP
+    ========================= */
+
+    @media (min-width: 760px) {
+
+      .desktop-nav {
+        display: flex;
+      }
+
+      .hamb {
+        display: none;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+      }
+
+      .hero-visual {
+        min-height: 510px;
+      }
+
+      .products {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .product-img {
+        height: 260px;
+      }
+
+      .about {
+        grid-template-columns: 1fr 1fr;
+        align-items: stretch;
+      }
+
+      .social {
+        grid-template-columns: 1.4fr .6fr;
+        align-items: center;
+        padding: 55px;
+      }
+
+      .contact {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.2fr .8fr;
+      }
+
+      .sticky {
+        display: none;
+      }
+    }
+
+    @media (max-width: 430px) {
+
+      .trust-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .trust {
+        padding: 22px 0;
+      }
+
+      .hero {
+        min-height: 650px;
+      }
+
+      .hero h1 {
+        letter-spacing: -3px;
+      }
+
+      .products {
+        grid-template-columns: 1fr;
+      }
+
+      .product-img {
+        height: 260px;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "HS Shoes",
+    "description": "Footwear brand with 10 years of experience based in Liaquatabad, Karachi, Pakistan.",
+    "telephone": "+923163393397",
+    "email": "Subhannoman3544@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Liaquatabad",
+      "addressRegion": "Karachi",
+      "addressCountry": "PK"
+    },
+    "sameAs": [
+      "https://www.instagram.com/itx.___.subhan/"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+  <div class="container nav">
+
+    <a class="brand" href="#home">
+      HS <span>Shoes</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+
+      <button
+        class="icon-btn"
+        aria-label="Open cart"
+        onclick="toggleCart()"
+      >
+        🛒 <span id="cartCount">0</span>
+      </button>
+
+      <a
+        class="icon-btn whatsapp-icon"
+        aria-label="WhatsApp HS Shoes"
+        href="https://wa.me/923163393397?text=Hi%20HS%20Shoes%2C%20I%27d%20like%20to%20know%20more%20about%20your%20shoes."
+        target="_blank"
+        rel="noopener"
+      >
+        ◉
+      </a>
+
+      <button
+        class="hamb"
+        aria-label="Open menu"
+        onclick="mobileMenu()"
+      >
+        ☰
+      </button>
+
+    </div>
+  </div>
+</header>
+
+
+<main id="home">
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+  <div class="container hero-grid">
+
+    <div class="hero-copy">
+
+      <span class="badge">
+        10 Years of Experience
+      </span>
+
+      <h1>
+        Step Into
+        <span>Your Style.</span>
+      </h1>
+
+      <p>
+        Discover stylish footwear from HS Shoes —
+        a trusted shoe brand with 10 years of experience.
+      </p>
+
+      <div class="actions">
+
+        <a
+          class="btn btn-red"
+          href="#shop"
+        >
+          Shop Shoes
+        </a>
+
+        <a
+          class="btn btn-white"
+          href="https://wa.me/923163393397?text=Hi%20HS%20Shoes%2C%20I%27d%20like%20to%20order%20shoes."
+          target="_blank"
+          rel="noopener"
+        >
+          Order on WhatsApp
+        </a>
+
+      </div>
+
+    </div>
+
+    <div
+      class="hero-visual"
+      role="img"
+      aria-label="Premium footwear image"
+    ></div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     TRUST
+========================= -->
+
+<section class="trust">
+
+  <div class="container trust-grid">
+
+    <div class="stat">
+      <strong>10+</strong>
+      <span>Years Experience</span>
+    </div>
+
+    <div class="stat">
+      <strong>HS Shoes</strong>
+      <span>Footwear Brand</span>
+    </div>
+
+    <div class="stat">
+      <strong>Liaquatabad</strong>
+      <span>Karachi</span>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     SHOP
+========================= -->
+
+<section class="section" id="shop">
+
+  <div class="container">
+
+    <div class="section-head">
+
+      <div class="eyebrow">
+        Shop HS Shoes
+      </div>
+
+      <h2 class="title">
+        Featured Shoes
+      </h2>
+
+      <p class="lead">
+        Sample products and prices are shown for demonstration.
+        Replace them with your actual HS Shoes products before publishing.
+      </p>
+
+    </div>
+
+
+    <div
+      class="filters"
+      id="filters"
+      aria-label="Product filters"
+    >
+      <button
+        class="filter active"
+        data-cat="all"
+        onclick="setFilter('all')"
+      >
+        All
+      </button>
+    </div>
+
+
+    <div
+      class="products"
+      id="products"
+    ></div>
+
+
+    <div class="edit-note">
+
+      Owner note:
+      the displayed products, prices and images are sample/demo content.
+
+      Edit the
+      <strong>products</strong>
+      array in this HTML file to add your real products.
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section class="section" id="about">
+
+  <div class="container about">
+
+    <div>
+
+      <div class="eyebrow">
+        Our Story
+      </div>
+
+      <h2 class="title">
+        10 Years. One Passion. Great Footwear.
+      </h2>
+
+      <p class="lead">
+        With 10 years of experience, HS Shoes is a footwear
+        brand based in Liaquatabad, Karachi, focused on bringing
+        customers stylish and quality footwear.
+      </p>
+
+    </div>
+
+
+    <div class="about-card">
+
+      <h3>
+        HS Shoes
+      </h3>
+
+      <p>
+        A decade of experience in footwear, with a simple goal:
+        make it easy for customers to discover styles they love
+        and contact the brand directly.
+      </p>
+
+      <a
+        class="btn btn-red"
+        href="#contact"
+      >
+        Get In Touch
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     WHY CHOOSE HS SHOES
+========================= -->
+
+<section class="section">
+
+  <div class="container">
+
+    <div class="section-head">
+
+      <div class="eyebrow">
+        Why HS Shoes
+      </div>
+
+      <h2 class="title">
+        Built on experience.
+      </h2>
+
+    </div>
+
+
+    <div class="why">
+
+      <div class="why-card">
+
+        <div class="num">
+          01
+        </div>
+
+        <h3>
+          10 Years Experience
+        </h3>
+
+        <p>
+          A decade of experience in footwear.
+        </p>
+
+      </div>
+
+
+      <div class="why-card">
+
+        <div class="num">
+          02
+        </div>
+
+        <h3>
+          Stylish Designs
+        </h3>
+
+        <p>
+          Showcase the latest available footwear styles.
+        </p>
+
+      </div>
+
+
+      <div class="why-card">
+
+        <div class="num">
+          03
+        </div>
+
+        <h3>
+          Easy Ordering
+        </h3>
+
+        <p>
+          Contact HS Shoes directly through WhatsApp.
+        </p>
+
+      </div>
+
+
+      <div class="why-card">
+
+        <div class="num">
+          04
+        </div>
+
+        <h3>
+          Karachi Based
+        </h3>
+
+        <p>
+          Based in Liaquatabad, Karachi.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     INSTAGRAM
+========================= -->
+
+<section class="section">
+
+  <div class="container social">
+
+    <div>
+
+      <div
+        class="eyebrow"
+        style="color:#ff9d3e"
+      >
+        Stay Connected
+      </div>
+
+      <h2
+        class="title"
+        style="color:#fff"
+      >
+        Follow HS Shoes on Instagram
+      </h2>
+
+      <p>
+        Discover our latest footwear, styles,
+        and updates on Instagram.
+      </p>
+
+    </div>
+
+
+    <a
+      class="btn insta"
+      href="https://www.instagram.com/itx.___.subhan/"
+      target="_blank"
+      rel="noopener"
+    >
+      ◎ Follow on Instagram
+    </a>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section class="section" id="contact">
+
+  <div class="container">
+
+    <div class="section-head">
+
+      <div class="eyebrow">
+        Contact
+      </div>
+
+      <h2 class="title">
+        Get In Touch
+      </h2>
+
+    </div>
+
+
+    <div class="contact">
+
+      <div class="contact-box">
+
+        <h3>
+          HS Shoes
+        </h3>
+
+        <p>
+          📍 Liaquatabad, Karachi, Pakistan
+        </p>
+
+        <p>
+          📞
+          <a href="tel:+923163393397">
+            0316-3393397
+          </a>
+        </p>
+
+        <p>
+          ✉️
+          <a href="mailto:Subhannoman3544@gmail.com">
+            Subhannoman3544@gmail.com
+          </a>
+        </p>
+
+      </div>
+
+
+      <div class="contact-box">
+
+        <h3>
+          Ready to order?
+        </h3>
+
+        <p>
+          Contact HS Shoes directly through your preferred channel.
+        </p>
+
+        <div class="actions">
+
+          <a
+            class="btn btn-red"
+            href="https://wa.me/923163393397?text=Hi%20HS%20Shoes%2C%20I%27d%20like%20to%20order%20shoes."
+            target="_blank"
+            rel="noopener"
+          >
+            WhatsApp Us
+          </a>
+
+          <a
+            class="btn"
+            style="background:#111;color:#fff"
+            href="tel:+923163393397"
+          >
+            Call Now
+          </a>
+
+          <a
+            class="btn"
+            style="background:#eee"
+            href="mailto:Subhannoman3544@gmail.com"
+          >
+            Email Us
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+  <div class="container footer-grid">
+
+    <div>
+
+      <div class="footer-brand">
+        HS Shoes
+      </div>
+
+      <div>
+        10 Years of Footwear Experience
+      </div>
+
+      <div>
+        Liaquatabad, Karachi, Pakistan
+      </div>
+
+      <div>
+        Phone: 0316-3393397
+      </div>
+
+      <div>
+        Email: Subhannoman3544@gmail.com
+      </div>
+
+    </div>
+
+
+    <div>
+
+      <div class="footer-links">
+
+        <a href="#home">
+          Home
+        </a>
+
+        <a href="#shop">
+          Shop
+        </a>
+
+        <a href="#about">
+          About
+        </a>
+
+        <a href="#contact">
+          Contact
+        </a>
+
+        <a
+          href="https://www.instagram.com/itx.___.subhan/"
+          target="_blank"
+          rel="noopener"
+        >
+          Instagram
+        </a>
+
+      </div>
+
+      <p>
+        © 2026 HS Shoes. All rights reserved.
+      </p>
+
+    </div>
+
+  </div>
+
+</footer>
+
+
+<!-- =========================
+     MOBILE STICKY BAR
+========================= -->
+
+<div class="sticky">
+
+  <a href="#shop">
+    Shop
+  </a>
+
+  <a
+    class="s-green"
+    href="https://wa.me/923163393397?text=Hi%20HS%20Shoes%2C%20I%27d%20like%20to%20order%20shoes."
+    target="_blank"
+    rel="noopener"
+  >
+    WhatsApp
+  </a>
+
+  <a
+    class="s-red"
+    href="tel:+923163393397"
+  >
+    Call
+  </a>
+
+</div>
+
+
+<!-- =========================
+     PRODUCT DETAILS MODAL
+========================= -->
+
+<div
+  class="product-modal"
+  id="productModal"
+  onclick="closeProductModal(event)"
+>
+
+  <div class="product-modal-card">
+
+    <button
+      class="modal-close"
+      aria-label="Close product details"
+      onclick="closeProductModal()"
+    >
+      ✕
+    </button>
+
+    <div
+      class="modal-image"
+      id="modalImage"
+    ></div>
+
+    <div class="modal-content">
+
+      <div class="eyebrow">
+        HS Shoes
+      </div>
+
+      <h2 id="modalName">
+        Product
+      </h2>
+
+      <div
+        class="modal-price"
+        id="modalPrice"
+      ></div>
+
+      <div
+        class="modal-meta"
+        id="modalMeta"
+      ></div>
+
+      <p
+        class="modal-description"
+        id="modalDescription"
+      ></p>
+
+      <div class="modal-actions">
+
+        <button
+          class="btn btn-red"
+          id="modalWhatsApp"
+        >
+          Order on WhatsApp
+        </button>
+
+        <button
+          class="btn"
+          style="background:#eee"
+          id="modalCart"
+        >
+          Add to Cart
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- =========================
+     CART
+========================= -->
+
+<div
+  class="overlay"
+  id="overlay"
+  onclick="toggleCart()"
+></div>
+
+
+<aside
+  class="cart-drawer"
+  id="cart"
+  aria-label="Shopping cart"
+>
+
+  <div class="cart-head">
+
+    <h2>
+      Your Cart
+    </h2>
+
+    <button
+      class="close"
+      onclick="toggleCart()"
+    >
+      ✕
+    </button>
+
+  </div>
+
+
+  <div
+    class="cart-items"
+    id="cartItems"
+  >
+    Your cart is empty.
+  </div>
+
+
+  <button
+    class="btn btn-red"
+    style="width:100%"
+    onclick="orderCart()"
+  >
+    Order Cart on WhatsApp
+  </button>
+
+</aside>
+
+
+<!-- =========================
+     TOAST
+========================= -->
+
+<div
+  class="toast"
+  id="toast"
+></div>
+
+
+<script>
+
+/* =====================================================
+   EDITABLE PRODUCT DATABASE
+   =====================================================
+
+   These are DEMO products.
+
+   Replace these with actual HS Shoes products.
+
+   Each product supports:
+
+   id
+   name
+   price
+   sizes
+   category
+   image
+   description
+
+===================================================== */
+
+const products = [
+
+  {
+    id: 1,
+    name: "Classic White Sneakers",
+    price: "Rs. 3,499",
+    sizes: "39, 40, 41, 42, 43",
+    category: "Men",
+    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=82",
+    description: "Sample product listing — replace with the actual HS Shoes product details."
+  },
+
+  {
+    id: 2,
+    name: "Everyday Fashion Shoes",
+    price: "Rs. 3,999",
+    sizes: "36, 37, 38, 39, 40",
+    category: "Women",
+    image: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=82",
+    description: "Sample product listing — replace with the actual HS Shoes product details."
+  },
+
+  {
+    id: 3,
+    name: "Casual Street Sneakers",
+    price: "Rs. 4,499",
+    sizes: "39, 40, 41, 42, 43",
+    category: "Casual",
+    image: "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=900&q=82",
+    description: "Sample product listing — replace with the actual HS Shoes product details."
+  },
+
+  {
+    id: 4,
+    name: "Modern Sport Sneakers",
+    price: "Rs. 4,999",
+    sizes: "40, 41, 42, 43, 44",
+    category: "Sneakers",
+    image: "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=900&q=82",
+    description: "Sample product listing — replace with the actual HS Shoes product details."
+  }
+
+];
+
+
+/* =====================================================
+   STATE
+===================================================== */
+
+let activeCategory = "all";
+let cart = [];
+
+
+/* =====================================================
+   PRODUCT FILTERS
+===================================================== */
+
+const filters = document.getElementById("filters");
+
+const categories = [
+  ...new Set(
+    products
+      .map(product => product.category)
+      .filter(Boolean)
+  )
+];
+
+
+categories.forEach(category => {
+
+  const button = document.createElement("button");
+
+  button.className = "filter";
+
+  button.dataset.cat = category;
+
+  button.textContent = category;
+
+  button.onclick = () => setFilter(category);
+
+  filters.appendChild(button);
+
+});
+
+
+function setFilter(category) {
+
+  activeCategory = category;
+
+  document
+    .querySelectorAll(".filter")
+    .forEach(button => {
+
+      button.classList.toggle(
+        "active",
+        button.dataset.cat === category
+      );
+
+    });
+
+  renderProducts();
+}
+
+
+/* =====================================================
+   ESCAPE HTML
+===================================================== */
+
+function esc(value) {
+
+  return String(value).replace(
+    /[&<>"']/g,
+    character => {
+
+      return {
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#039;"
+      }[character];
+
+    }
+  );
+
+}
+
+
+/* =====================================================
+   RENDER PRODUCTS
+===================================================== */
+
+function renderProducts() {
+
+  const box = document.getElementById("products");
+
+  const list =
+    activeCategory === "all"
+      ? products
+      : products.filter(
+          product =>
+            product.category === activeCategory
+        );
+
+
+  box.innerHTML = list
+    .map(product => {
+
+      return `
+
+        <article class="product">
+
+          <div
+            class="product-img ${
+              product.image ? "" : "placeholder"
+            }"
+            ${
+              product.image
+                ? `style="background-image:url('${product.image}')"`
+                : ""
+            }
+          >
+            ${
+              product.image
+                ? ""
+                : "Product Image Placeholder"
+            }
+          </div>
+
+
+          <div class="product-body">
+
+            <h3>
+              ${esc(product.name)}
+            </h3>
+
+            <div class="meta">
+              Sizes:
+              ${esc(product.sizes)}
+              ·
+              ${esc(product.category)}
+            </div>
+
+            <div class="price">
+              ${esc(product.price)}
+            </div>
+
+
+            <div class="product-actions">
+
+              <button
+                class="small-btn"
+                onclick="viewProduct(${product.id})"
+              >
+                View Details
+              </button>
+
+
+              <button
+                class="small-btn red"
+                onclick="orderProduct(${product.id})"
+              >
+                Order on WhatsApp
+              </button>
+
+            </div>
+
+          </div>
+
+        </article>
+
+      `;
+
+    })
+    .join("");
+
+}
+
+
+/* =====================================================
+   WHATSAPP
+===================================================== */
+
+function waText(product) {
+
+  return (
+    "Hi HS Shoes, I'm interested in " +
+    product.name +
+    ". Please share availability and ordering details."
+  );
+
+}
+
+
+/*
+  Central WhatsApp function.
+
+  This is intentionally kept simple and uses the
+  official wa.me format with the Pakistani number
+  converted to international format.
+
+  0316-3393397
+  becomes
+  +92 316 3393397
+*/
+
+function openWhatsApp(message) {
+
+  const url =
+    "https://wa.me/923163393397?text=" +
+    encodeURIComponent(message);
+
+  window.location.href = url;
+
+}
+
+
+function orderProduct(id) {
+
+  const product =
+    products.find(item => item.id === id);
+
+  if (!product) {
+    return;
+  }
+
+  openWhatsApp(
+    waText(product)
+  );
+
+}
+
+
+/* =====================================================
+   PRODUCT DETAILS
+===================================================== */
+
+function viewProduct(id) {
+
+  const product =
+    products.find(item => item.id === id);
+
+  if (!product) {
+    return;
+  }
+
+
+  document.getElementById(
+    "modalName"
+  ).textContent = product.name;
+
+
+  document.getElementById(
+    "modalPrice"
+  ).textContent = product.price;
+
+
+  document.getElementById(
+    "modalMeta"
+  ).textContent =
+    `Sizes: ${product.sizes} · Category: ${product.category}`;
+
+
+  document.getElementById(
+    "modalDescription"
+  ).textContent =
+    product.description;
+
+
+  const image =
+    document.getElementById("modalImage");
+
+
+  if (product.image) {
+
+    image.style.backgroundImage =
+      `url("${product.image}")`;
+
+    image.classList.remove("placeholder");
+
+    image.textContent = "";
+
+  } else {
+
+    image.style.backgroundImage = "none";
+
+    image.classList.add("placeholder");
+
+    image.textContent =
+      "Product Image Placeholder";
+
+  }
+
+
+  document.getElementById(
+    "modalWhatsApp"
+  ).onclick = () => {
+
+    openWhatsApp(
+      waText(product)
+    );
+
+  };
+
+
+  document.getElementById(
+    "modalCart"
+  ).onclick = () => {
+
+    addToCart(product.id);
+
+    closeProductModal();
+
+  };
+
+
+  document
+    .getElementById("productModal")
+    .classList.add("open");
+
+
+  document.body.classList.add(
+    "modal-open"
+  );
+
+}
+
+
+function closeProductModal(event) {
+
+  const modal =
+    document.getElementById("productModal");
+
+
+  if (
+    event &&
+    event.target !== modal
+  ) {
+    return;
+  }
+
+
+  modal.classList.remove("open");
+
+  document.body.classList.remove(
+    "modal-open"
+  );
+
+}
+
+
+/* =====================================================
+   CART
+===================================================== */
+
+function addToCart(id) {
+
+  const product =
+    products.find(item => item.id === id);
+
+  if (!product) {
+    return;
+  }
+
+
+  cart.push(product);
+
+
+  document.getElementById(
+    "cartCount"
+  ).textContent = cart.length;
+
+
+  renderCart();
+
+  showToast(
+    "Added to cart"
+  );
+
+}
+
+
+function renderCart() {
+
+  const box =
+    document.getElementById("cartItems");
+
+
+  if (!cart.length) {
+
+    box.innerHTML =
+      "Your cart is empty.";
+
+    return;
+
+  }
+
+
+  box.innerHTML =
+    cart
+      .map(
+        (product, index) => `
+
+          <div
+            style="
+              padding:12px 0;
+              border-bottom:1px solid #eee;
+            "
+          >
+
+            <strong>
+              ${esc(product.name)}
+            </strong>
+
+            <br>
+
+            <small>
+              ${esc(product.price)}
+            </small>
+
+
+            <button
+              onclick="removeFromCart(${index})"
+              style="
+                float:right;
+                border:0;
+                background:none;
+                color:#e52d27;
+                cursor:pointer;
+              "
+            >
+              Remove
+            </button>
+
+          </div>
+
+        `
+      )
+      .join("");
+
+}
+
+
+function removeFromCart(index) {
+
+  cart.splice(index, 1);
+
+  document.getElementById(
+    "cartCount"
+  ).textContent = cart.length;
+
+  renderCart();
+
+}
+
+
+function orderCart() {
+
+  if (!cart.length) {
+
+    showToast(
+      "Your cart is empty"
+    );
+
+    return;
+
+  }
+
+
+  const productList =
+    cart
+      .map(
+        product =>
+          "• " + product.name
+      )
+      .join("\n");
+
+
+  const message =
+    "Hi HS Shoes, I'd like to order:\n" +
+    productList;
+
+
+  openWhatsApp(message);
+
+}
+
+
+/* =====================================================
+   CART DRAWER
+===================================================== */
+
+function toggleCart() {
+
+  document
+    .getElementById("cart")
+    .classList.toggle("open");
+
+
+  document
+    .getElementById("overlay")
+    .classList.toggle("open");
+
+}
+
+
+/* =====================================================
+   MOBILE MENU
+===================================================== */
+
+function mobileMenu() {
+
+  const navigation =
+    document.querySelector(".desktop-nav");
+
+
+  if (window.innerWidth < 760) {
+
+    navigation.style.display =
+      navigation.style.display === "flex"
+        ? "none"
+        : "flex";
+
+    navigation.style.position =
+      "absolute";
+
+    navigation.style.top =
+      "70px";
+
+    navigation.style.left =
+      "0";
+
+    navigation.style.right =
+      "0";
+
+    navigation.style.padding =
+      "20px";
+
+    navigation.style.background =
+      "#fff";
+
+    navigation.style.flexDirection =
+      "column";
+
+  }
+
+}
+
+
+/* =====================================================
+   TOAST
+===================================================== */
+
+function showToast(message) {
+
+  const toast =
+    document.getElementById("toast");
+
+
+  toast.textContent = message;
+
+  toast.classList.add("show");
+
+
+  setTimeout(
+    () => {
+
+      toast.classList.remove("show");
+
+    },
+    1800
+  );
+
+}
+
+
+/* =====================================================
+   INITIALIZE
+===================================================== */
+
+renderProducts();
+
+</script>
+
+</body>
+</html>
+```
